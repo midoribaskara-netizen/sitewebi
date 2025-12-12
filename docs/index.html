@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+     <title>Inventary Dreams</title>
+</head>
+<body>
+
+<!-- en tete du site avec le logo le menu burger la barre de recherche et le bouton connexion -->
+
+    <header class="head">
+        <div class="left-header">
+            <button id="burger-btn" class="burger-btn">☰</button>
+            <h1 class="logo">Inventary Dreams</h1> 
+        </div>
+
+    <div class="recherche">
+        <input type="text" placeholder="Recherche...">
+    </div>
+     <button class="mode-btn" onclick="changemode()" id="mode-btn">Mode Espion</button>
+     
+     <div class="sign">
+        <button class="tab-btn" data-tab="tab-sign"> Sign it</button>
+     </div>
+
+
+</header>
+
+<!-- créations des menus -->
+
+    <nav id="burger-menu" class="burger-menu">
+            <a href="#"> Menu </a>
+            <a href="#"> About </a>
+            <a href="#"> Service </a>
+            <a href="#"> Contact</a>    
+    </nav>
+
+    <img src="background.jpg" alt="bannière" class="bannière">
+
+<!-- création du box actualité-->
+
+    <section class="actualité">
+        <div class="box">
+            <div class="image">
+                <img src="spyfamily.jpg" alt="picture">
+            </div>
+            <div class="text">
+                <h2>Découvrir l'extraordinaire Aventure d'Anya et ses amies !</h2>
+                <p>
+                    Venez Découvrir l'Extraordinaire aventure d'Anya et ses amies en collectionnant des cartes !
+                    Sortie en 2021 par l'éditeur Shūeisha vous y trouverez tout types de carte tel que :
+                </p>
+                <ul>
+                    <li>Les cartes communes</li>
+                    <li>Les cartes rares</li>
+                    <li>Les cartes super rares</li>
+                    <li>Les cartes collectors</li>
+                </ul>
+                <p>
+                    collectionnez les toutes et apprenez en plus sur la vie d'Anya Forger et de ses amies
+                    Bon Espionnage !
+                </p>
+            </div>
+        </div>
+    </section>
+
+<!-- création de la box des cartes -->
+
+    <section class="carte-box">
+        <div class="carte-container">
+
+
+            <div class="carte tab-card" data-card="anya">
+                <img src="anya2.jpg" alt="Anya">
+            </div>
+
+
+            <div class="carte tab-card" data-card="becky">
+                <img src="becky.jpg" alt="Becky">
+            </div>
+
+
+            <div class="carte tab-card" data-card="damian">
+                <img src="damien2.jpg" alt="Damian">
+            </div>
+
+
+            <div class="carte tab-card" data-card="anya0">
+                <img src="anya0.jpg" alt="Anya0">
+            </div>
+
+
+            <div class="carte tab-card" data-card="family">
+                <img src="family.jpg" alt="Family">
+            </div>
+
+
+            <div class="carte tab-card" data-card="collector">
+                <img src="collector.jpg" alt="Collector">
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+<!--création du footer -->
+
+     <div class="footer" >
+        <h3>CONTACT-NOUS POUR PLUS D'INFOS</h3>
+     <ul>
+        <li>crée sur Visual Studio Code à l'iim digital school</li>
+        <li>sources des images : pinterest et weiss shwartz</li>
+    </ul>
+
+
+    <footer>
+        <small>Copyright © 2025 inventarydream.com. Tous droits réservés.</small>
+
+
+<script src="main.js"></script>
+
+
+</footer>
+
+
+</body>
+
+
+</html>
